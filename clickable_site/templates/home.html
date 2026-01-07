@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<center>
+    <h1>Welcome to My Website</h1>
+    <p>This website is fully clickable using HTML + Python (Flask).</p>
+
+    <!-- Picture -->
+    <img src="{{ url_for('static', filename='image.jpg') }}" alt="My Picture" width="300">
+
+    <p>Use the menu above to navigate.</p>
+</center>
+
+{% endblock %}

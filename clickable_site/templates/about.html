@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<center>
+    <h1>About Me</h1>
+    <p>My name is Mahin. I am learning Python and Web Development.</p>
+
+    <!-- Picture -->
+    <img src="{{ url_for('static', filename='image.jpg') }}" alt="About Picture" width="200">
+
+    <p>This page is clickable from the navigation menu.</p>
+</center>
+
+{% endblock %}

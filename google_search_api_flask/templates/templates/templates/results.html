@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results for "{{ query }}"</title>
+</head>
+<body>
+    <h2>Image Results for: "{{ query }}"</h2>
+
+    {% for item in results %}
+        <div style="margin-bottom: 30px; text-align:center;">
+            <a href="{{ item.link }}" target="_blank">
+                <img src="{{ item.link }}" alt="{{ item.title }}" width="300">
+            </a>
+            <p>{{ item.title }}</p>
+        </div>
+    {% endfor %}
+
+    <center>
+        <a href="/">🔙 Back to Search</a>
+    </center>
+</body>
+</html>
